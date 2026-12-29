@@ -21,7 +21,7 @@ class Settings(BaseSettings):
         env_nested_delimiter="."  # Позволяет использовать вложенные переменные, например: LOCUST_USER.WAIT_TIME_MIN
     )
 
-    # Вложенные секции настроекpip install --upgrade load-testing-hub
+    # Вложенные секции настроек pip install --upgrade load-testing-hub
     locust_user: LocustUserConfig  # Настройки виртуального пользователя
     gateway_http_client: HTTPClientConfig  # Настройки HTTP-клиента
     gateway_grpc_client: GRPCClientConfig  # Настройки gRPC-клиента
